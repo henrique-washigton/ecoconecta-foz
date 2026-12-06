@@ -6,7 +6,7 @@ Ao adicionar uma imagem, preencher a linha correspondente com autor, fonte e lic
 
 | Arquivo | Status | Autor | Fonte (link) | Licença |
 |---|---|---|---|---|
-| `hero.webp` | pendente | | | |
+| `hero.webp` | usada | Desconhecido | Imagem recebida do autor do projeto, de sites de notícias de Foz do Iguaçu (campanhas de coleta anteriores) | Pendente: autorização ou licença de uso |
 | `cartilha-apresentacao.webp` | pendente | | | |
 | `sustentabilidade.webp` | pendente | | | |
 | `pegada-ecologica.webp` | pendente | | | |
@@ -14,7 +14,7 @@ Ao adicionar uma imagem, preencher a linha correspondente com autor, fonte e lic
 | `descarte-preparo.webp` | pendente | | | |
 | `pilhas.webp` | pendente | | | |
 | `ponto-lixotec.webp` | pendente | | | |
-| `ponto-fibra.webp` | pendente | | | |
+| `ponto-fibra.webp` | usada | Desconhecido | Imagem recebida do autor do projeto, de sites de notícias de Foz do Iguaçu (campanhas de coleta anteriores) | Pendente: autorização ou licença de uso. A foto mostra a marca da Fibra no coletor |
 | `empreendedor.webp` | pendente | | | |
 
 Termos de busca sugeridos (em inglês): "electronic waste recycling", "recycling community", "green leaves sustainability", "ecological footprint", "phone repair", "old phones box", "used batteries", "e-waste collection", "electronics repair shop".
