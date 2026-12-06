@@ -29,4 +29,4 @@ Os depoimentos enviados só aparecem depois de aprovados. Para aprovar, marque `
 
 ## Autor
 
-Henrique Paes de Almeida Washington, Engenharia de Software, 2026.
+Henrique Paes de Almeida Washigton, Engenharia de Software, 2026.
