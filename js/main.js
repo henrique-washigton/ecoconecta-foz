@@ -1,11 +1,14 @@
-// Menu mobile e acessibilidade (tamanho de fonte e alto contraste).
-// Preferências salvas em localStorage, com try/catch para navegadores que bloqueiam o armazenamento.
+// Interface: menu mobile, tamanho da fonte, alto contraste, cabeçalho fixo,
+// botão voltar ao topo e animações ao rolar. Preferências em localStorage (com try/catch).
 (function () {
   "use strict";
+
+  document.documentElement.classList.add("js");
 
   var CHAVE_FONTE = "ecoconecta_fonte";
   var CHAVE_CONTRASTE = "ecoconecta_contraste";
   var ESCALAS = [100, 112, 125, 140];
+  var reduzirMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function ler(chave) {
     try {
@@ -33,7 +36,6 @@
       botaoMenu.setAttribute("aria-expanded", aberto ? "true" : "false");
     });
 
-    // Fecha o menu ao escolher um item (telas pequenas)
     menu.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
         if (window.matchMedia("(max-width: 767px)").matches) {
@@ -41,6 +43,51 @@
           botaoMenu.setAttribute("aria-expanded", "false");
         }
       });
+    });
+  }
+
+  // Cabeçalho que encolhe ao rolar
+  var cabecalho = document.getElementById("cabecalho");
+  var botaoTopo = document.getElementById("voltar-topo");
+
+  function aoRolar() {
+    var y = window.scrollY || window.pageYOffset;
+    if (cabecalho) {
+      cabecalho.classList.toggle("encolhido", y > 60);
+    }
+    if (botaoTopo) {
+      botaoTopo.classList.toggle("visivel", y > 600);
+    }
+  }
+
+  window.addEventListener("scroll", aoRolar, { passive: true });
+  aoRolar();
+
+  if (botaoTopo) {
+    botaoTopo.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: reduzirMovimento ? "auto" : "smooth" });
+    });
+  }
+
+  // Animações ao rolar
+  var elementos = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduzirMovimento) {
+    var observador = new IntersectionObserver(function (entradas, obs) {
+      entradas.forEach(function (entrada) {
+        if (entrada.isIntersecting) {
+          entrada.target.classList.add("visivel");
+          obs.unobserve(entrada.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    elementos.forEach(function (el) {
+      observador.observe(el);
+    });
+  } else {
+    // Sem suporte ou com movimento reduzido: mostra tudo de imediato.
+    elementos.forEach(function (el) {
+      el.classList.add("visivel");
     });
   }
 

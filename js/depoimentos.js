@@ -6,6 +6,7 @@
   var CHAVE_ENVIO = "ecoconecta_ultimo_envio";
   var INTERVALO_MS = 60 * 1000;
   var TIPOS_VALIDOS = ["depoimento", "dica", "sugestao"];
+  var ROTULOS_TIPO = { depoimento: "Depoimento", dica: "Dica", sugestao: "Sugestão" };
 
   var form = document.getElementById("form-depoimento");
   if (!form) return;
@@ -30,7 +31,8 @@
   var avisoSupabase = document.getElementById("aviso-supabase");
   var lista = document.getElementById("lista-depoimentos");
   var statusLista = document.getElementById("status-lista");
-  var filtroTipo = document.getElementById("filtro-tipo");
+  var chips = document.querySelectorAll(".chip-filtro");
+  var filtroAtual = "todos";
 
   // Configuração
   function supabaseConfigurado() {
@@ -89,10 +91,9 @@
     return ok;
   }
 
-  // Contador de caracteres da mensagem
+  // Contador de caracteres
   campos.mensagem.addEventListener("input", function () {
-    var total = campos.mensagem.value.length;
-    contador.textContent = total + " / 500 caracteres";
+    contador.textContent = campos.mensagem.value.length + " / 500 caracteres";
   });
 
   // Limite de envio (anti-spam simples)
@@ -176,19 +177,49 @@
   function criarItem(dado) {
     var li = document.createElement("li");
 
-    var cabeca = document.createElement("p");
+    var avatar = document.createElement("div");
+    avatar.className = "avatar";
+    avatar.setAttribute("aria-hidden", "true");
+    avatar.textContent = (dado.nome || "?").trim().charAt(0).toUpperCase();
+
+    var corpo = document.createElement("div");
+
+    var cabeca = document.createElement("div");
     cabeca.className = "cabeca";
-    var rotulo = { depoimento: "Depoimento", dica: "Dica", sugestao: "Sugestão" }[dado.tipo] || dado.tipo;
-    var partes = [rotulo, dado.nome];
-    if (dado.bairro) partes.push(dado.bairro);
-    cabeca.textContent = partes.join(" · ");
+
+    var nomeEl = document.createElement("strong");
+    nomeEl.textContent = dado.nome;
+    cabeca.appendChild(nomeEl);
+
+    if (dado.bairro) {
+      var bairroEl = document.createElement("span");
+      bairroEl.textContent = dado.bairro;
+      cabeca.appendChild(bairroEl);
+    }
+
+    var etiqueta = document.createElement("span");
+    etiqueta.className = "etiqueta-tipo tipo-" + dado.tipo;
+    etiqueta.textContent = ROTULOS_TIPO[dado.tipo] || dado.tipo;
+    cabeca.appendChild(etiqueta);
+
+    if (dado.criado_em) {
+      var data = new Date(dado.criado_em);
+      if (!isNaN(data.getTime())) {
+        var dataEl = document.createElement("time");
+        dataEl.dateTime = data.toISOString();
+        dataEl.textContent = data.toLocaleDateString("pt-BR");
+        cabeca.appendChild(dataEl);
+      }
+    }
 
     var texto = document.createElement("p");
     texto.className = "mensagem";
     texto.textContent = dado.mensagem;
 
-    li.appendChild(cabeca);
-    li.appendChild(texto);
+    corpo.appendChild(cabeca);
+    corpo.appendChild(texto);
+    li.appendChild(avatar);
+    li.appendChild(corpo);
     return li;
   }
 
@@ -196,12 +227,11 @@
     lista.innerHTML = "";
     statusLista.textContent = "Carregando comentários...";
 
-    var filtro = filtroTipo.value;
     var url = window.SUPABASE_CONFIG.url +
       "/rest/v1/depoimentos?select=nome,tipo,mensagem,bairro,criado_em" +
       "&aprovado=eq.true&order=criado_em.desc";
-    if (filtro !== "todos") {
-      url += "&tipo=eq." + encodeURIComponent(filtro);
+    if (filtroAtual !== "todos") {
+      url += "&tipo=eq." + encodeURIComponent(filtroAtual);
     }
 
     try {
@@ -210,7 +240,15 @@
       var dados = await resposta.json();
 
       if (!dados.length) {
-        statusLista.textContent = "Ainda não há depoimentos publicados. Seja o primeiro!";
+        lista.innerHTML = "";
+        var vazio = document.createElement("li");
+        vazio.className = "estado-vazio";
+        vazio.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>';
+        var texto = document.createElement("p");
+        texto.textContent = "Ainda não há depoimentos publicados. Seja o primeiro!";
+        vazio.appendChild(texto);
+        lista.appendChild(vazio);
+        statusLista.textContent = "";
         return;
       }
       statusLista.textContent = "";
@@ -222,6 +260,17 @@
     }
   }
 
+  // Filtro por tipo (botões tipo chip)
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      filtroAtual = chip.getAttribute("data-tipo");
+      chips.forEach(function (c) {
+        c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+      });
+      carregarLista();
+    });
+  });
+
   // Inicialização
   if (!supabaseConfigurado()) {
     desabilitarFormulario("Depoimentos indisponíveis no momento. Tente novamente mais tarde.");
@@ -229,6 +278,5 @@
     return;
   }
 
-  filtroTipo.addEventListener("change", carregarLista);
   carregarLista();
 })();

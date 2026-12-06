@@ -10,9 +10,12 @@
 <body>
   <a class="pular" href="#main">Pular para o conteúdo</a>
 
-  <header class="cabecalho">
+  <header class="cabecalho" id="cabecalho">
     <div class="barra">
-      <a class="marca" href="#inicio">EcoConecta Foz</a>
+      <a class="marca" href="#inicio">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l7-7"/></svg>
+        EcoConecta Foz
+      </a>
       <div class="acessibilidade" role="group" aria-label="Acessibilidade">
         <button type="button" id="btn-fonte-menos" aria-label="Diminuir tamanho da letra">A−</button>
         <button type="button" id="btn-fonte-mais" aria-label="Aumentar tamanho da letra">A+</button>
@@ -37,279 +40,460 @@
 
     <!-- 4.1 Início -->
     <section id="inicio" class="hero">
-      <h1>EcoConecta Foz</h1>
-      <p class="lead">Descarte certo de pilhas e eletrônicos em Foz do Iguaçu.</p>
-      <div class="botoes">
-        <a class="botao" href="#pontos-de-coleta">Onde descartar</a>
-        <a class="botao botao-secundario" href="#depoimentos">Deixe sua dica</a>
+      <div class="hero-conteudo">
+        <span class="selo">Foz do Iguaçu · Projeto acadêmico</span>
+        <h1>Descarte certo começa com informação</h1>
+        <p class="lead">Onde e como descartar pilhas, baterias e eletrônicos em Foz do Iguaçu.</p>
+        <div class="botoes">
+          <a class="botao" href="#pontos-de-coleta">Onde descartar</a>
+          <a class="botao botao-contorno" href="#depoimentos">Deixe sua dica</a>
+        </div>
       </div>
     </section>
 
+    <ul class="destaques reveal" aria-label="Destaques">
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><rect x="5" y="7" width="12" height="10" rx="2"/><path d="M17 10h2v4h-2"/></svg>
+        <span>Pilhas têm destino próprio</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 22s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <span>Pontos de coleta na cidade</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/></svg>
+        <span>Orientação para empresas</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M4 5h16v11H9l-5 4z"/></svg>
+        <span>Espaço para a comunidade</span>
+      </li>
+    </ul>
+
     <!-- 4.2 Cartilha -->
-    <section id="cartilha" class="secao">
-      <h2>Cartilha de Boas Práticas</h2>
-      <p class="intro">Uma cartilha eletrônica sobre consumo e descarte responsáveis de eletrônicos, com informações para moradores e pequenos empreendedores.</p>
+    <section id="cartilha" class="secao fundo-claro">
+      <div class="container">
+        <h2>Cartilha de Boas Práticas</h2>
+        <p class="intro">Uma cartilha eletrônica sobre consumo e descarte responsáveis de eletrônicos, com informações para moradores e pequenos empreendedores.</p>
 
-      <article class="bloco">
-        <h3>Apresentação</h3>
-        <!-- REVISAR: texto do aluno -->
-        <p>Esta cartilha foi criada por estudantes de Engenharia de Software, como parte do Projeto Multidisciplinar II, para moradores de Foz do Iguaçu e pequenos empreendedores da cidade.</p>
-        <p>Muita gente não sabe para onde levar pilhas, baterias e aparelhos antigos. Quando esses materiais vão para o lixo comum, podem contaminar o solo e a água. Aqui você encontra orientações simples para fazer o descarte certo.</p>
-      </article>
-
-      <article class="bloco">
-        <h3>Algumas palavras sobre Sustentabilidade</h3>
-        <!-- REVISAR: texto do aluno -->
-        <p>Sustentabilidade é atender às necessidades de hoje sem comprometer a capacidade das gerações futuras de atender às suas próprias necessidades.</p>
-        <p>Isso vale para a água, a energia e os materiais que usamos todos os dias, inclusive os aparelhos eletrônicos.</p>
-      </article>
-
-      <article class="bloco">
-        <h3>Pegada Ecológica</h3>
-        <!-- REVISAR: texto do aluno -->
-        <p>A pegada ecológica mede o impacto que nossas escolhas causam no planeta, como a quantidade de recursos naturais consumidos e de resíduos gerados.</p>
-        <p>Trocar de celular com frequência e descartar os aparelhos antigos de forma errada aumenta essa pegada, porque exige mais matéria-prima e produz mais lixo eletrônico.</p>
-      </article>
-
-      <article class="bloco">
-        <h3>Consumo consciente</h3>
-        <!-- REVISAR: texto do aluno -->
-        <p>Consumo consciente é comprar apenas o que se precisa, usar por mais tempo e escolher produtos que podem ser consertados ou reaproveitados.</p>
-        <ul>
-          <li>Conserte o aparelho antes de trocar por outro.</li>
-          <li>Prefira pilhas recarregáveis para controles, brinquedos e relógios.</li>
-          <li>Troque de celular só quando ele realmente não atender mais às suas necessidades.</li>
-        </ul>
-      </article>
-
-      <article class="bloco">
-        <h3>Os 5 Rs</h3>
-        <!-- REVISAR: texto do aluno -->
-        <div class="cartoes-r">
-          <div class="cartao-r"><h4>Repensar</h4><p>Você realmente precisa deste aparelho? Pense antes de comprar.</p></div>
-          <div class="cartao-r"><h4>Recusar</h4><p>Recuse brindes eletrônicos que você não vai usar.</p></div>
-          <div class="cartao-r"><h4>Reduzir</h4><p>Compre menos e escolha aparelhos mais duráveis.</p></div>
-          <div class="cartao-r"><h4>Reutilizar</h4><p>Doe ou repasse aparelhos que ainda funcionam.</p></div>
-          <div class="cartao-r"><h4>Reciclar</h4><p>Leve pilhas e eletrônicos a um ponto de coleta quando não houver mais uso.</p></div>
+        <div class="split reveal">
+          <article class="bloco">
+            <h3>Apresentação</h3>
+            <!-- REVISAR: texto do aluno -->
+            <p>Esta cartilha foi criada por estudantes de Engenharia de Software, como parte do Projeto Multidisciplinar II, para moradores de Foz do Iguaçu e pequenos empreendedores da cidade.</p>
+            <p>Muita gente não sabe para onde levar pilhas, baterias e aparelhos antigos. Quando esses materiais vão para o lixo comum, podem contaminar o solo e a água. Aqui você encontra orientações simples para fazer o descarte certo.</p>
+          </article>
+          <div class="foto foto-altura" role="img" aria-label="Pessoas separando materiais recicláveis" style="background-image:url('../img/cartilha-apresentacao.webp')"></div>
         </div>
-      </article>
 
-      <article class="bloco">
-        <h3>Ações de Sustentabilidade</h3>
+        <div class="grid-2">
+          <article class="cartao reveal">
+            <div class="foto foto-topo" role="img" aria-label="Folhas verdes representando sustentabilidade" style="background-image:url('../img/sustentabilidade.webp')"></div>
+            <div class="cartao-corpo">
+              <h3>Algumas palavras sobre Sustentabilidade</h3>
+              <!-- REVISAR: texto do aluno -->
+              <p>Sustentabilidade é atender às necessidades de hoje sem comprometer a capacidade das gerações futuras de atender às suas próprias necessidades.</p>
+              <p>Isso vale para a água, a energia e os materiais que usamos todos os dias, inclusive os aparelhos eletrônicos.</p>
+            </div>
+          </article>
+          <article class="cartao reveal">
+            <div class="foto foto-topo" role="img" aria-label="Pegada marcada na grama" style="background-image:url('../img/pegada-ecologica.webp')"></div>
+            <div class="cartao-corpo">
+              <h3>Pegada Ecológica</h3>
+              <!-- REVISAR: texto do aluno -->
+              <p>A pegada ecológica mede o impacto que nossas escolhas causam no planeta, como a quantidade de recursos naturais consumidos e de resíduos gerados.</p>
+              <p>Trocar de celular com frequência e descartar os aparelhos antigos de forma errada aumenta essa pegada, porque exige mais matéria-prima e produz mais lixo eletrônico.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="faixa-consumo reveal">
+          <div class="foto" role="img" aria-label="Pessoa consertando um celular" style="background-image:url('../img/consumo-consciente.webp')"></div>
+          <div class="faixa-texto">
+            <h3>Consumo consciente</h3>
+            <!-- REVISAR: texto do aluno -->
+            <p>Consumo consciente é comprar apenas o que se precisa, usar por mais tempo e escolher produtos que podem ser consertados ou reaproveitados.</p>
+            <ul class="checks">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12l4 4 10-10"/></svg>Conserte o aparelho antes de trocar por outro.</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12l4 4 10-10"/></svg>Prefira pilhas recarregáveis para controles, brinquedos e relógios.</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12l4 4 10-10"/></svg>Troque de celular só quando ele realmente não atender mais às suas necessidades.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="subtitulo-centro">Os 5 Rs</h3>
         <!-- REVISAR: texto do aluno -->
-        <div class="cartoes-acoes">
-          <div class="cartao">
+        <div class="cartoes-r reveal">
+          <div class="cartao-r nivel-1">
+            <span class="numero-r">1</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+            <h4>Repensar</h4><p>Você realmente precisa deste aparelho? Pense antes de comprar.</p>
+          </div>
+          <div class="cartao-r nivel-2">
+            <span class="numero-r">2</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            <h4>Recusar</h4><p>Recuse brindes eletrônicos que você não vai usar.</p>
+          </div>
+          <div class="cartao-r nivel-3">
+            <span class="numero-r">3</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M5 12h14M5 12l5-5M5 12l5 5"/></svg>
+            <h4>Reduzir</h4><p>Compre menos e escolha aparelhos mais duráveis.</p>
+          </div>
+          <div class="cartao-r nivel-4">
+            <span class="numero-r">4</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>
+            <h4>Reutilizar</h4><p>Doe ou repasse aparelhos que ainda funcionam.</p>
+          </div>
+          <div class="cartao-r nivel-5">
+            <span class="numero-r">5</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>
+            <h4>Reciclar</h4><p>Leve pilhas e eletrônicos a um ponto de coleta quando não houver mais uso.</p>
+          </div>
+        </div>
+
+        <h3 class="subtitulo-centro">Ações de Sustentabilidade</h3>
+        <!-- REVISAR: texto do aluno -->
+        <div class="grid-acoes reveal">
+          <div class="cartao acao acao-agua">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/></svg>
             <h4>Água</h4>
             <p>Pilhas descartadas no lixo comum podem contaminar o solo e chegar aos lençóis freáticos. Guarde-as e leve a um ponto de coleta.</p>
           </div>
-          <div class="cartao">
+          <div class="cartao acao acao-energia">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
             <h4>Energia elétrica</h4>
             <p>Tire carregadores da tomada quando não estiverem em uso. Prefira aparelhos com o selo Procel de classe A.</p>
           </div>
-          <div class="cartao">
+          <div class="cartao acao acao-reciclagem">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>
             <h4>Reciclagem de materiais</h4>
             <p>Separe o lixo eletrônico do lixo comum e use a coleta seletiva da cidade para o que for reciclável.</p>
           </div>
-          <div class="cartao">
+          <div class="cartao acao acao-consumo">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
             <h4>Consumo consciente</h4>
             <p>Antes de trocar um aparelho, pergunte se ele pode ser consertado ou reaproveitado.</p>
           </div>
-          <div class="cartao">
+          <div class="cartao acao acao-cidadania">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M14 20c0-2.5 1.3-4.5 3.5-4.5S21 17.5 21 20"/></svg>
             <h4>Cidadania</h4>
             <p>Cobre das lojas a logística reversa, ou seja, o recolhimento dos produtos após o uso. E compartilhe esta cartilha com seus vizinhos.</p>
           </div>
         </div>
-      </article>
+      </div>
     </section>
 
     <!-- 4.3 Como descartar -->
     <section id="como-descartar" class="secao">
-      <h2>Como descartar</h2>
-      <ol class="passos">
-        <li class="passo"><h3>Apague seus dados</h3><p>Faça backup das informações do celular, notebook ou HD e restaure o aparelho para o padrão de fábrica.</p></li>
-        <li class="passo"><h3>Retire pilhas e baterias</h3><p>Retire as pilhas e baterias dos aparelhos e guarde-as separadas.</p></li>
-        <li class="passo"><h3>Proteja os polos das baterias de lítio</h3><p>Cubra os polos com fita adesiva. Isso evita curto-circuito e incêndio.</p></li>
-        <li class="passo"><h3>Cuidado com baterias danificadas</h3><p>Não quebre, não fure e não molhe baterias infladas. Leve-as com cuidado.</p></li>
-        <li class="passo"><h3>Guarde em local seco</h3><p>Armazene tudo em caixa ou pote seco até levar ao ponto de coleta.</p></li>
-        <li class="passo"><h3>Confirme antes de sair</h3><p>Antes de sair de casa, confirme se o local aceita o item que você vai levar.</p></li>
-      </ol>
+      <div class="container">
+        <h2>Como descartar</h2>
 
-      <h3>Pode ou não pode?</h3>
-      <p class="aviso"><strong>Atenção:</strong> os pontos desta página <strong>não recebem pilhas comuns</strong>. Veja o bloco de pilhas em "Pontos de coleta".</p>
-      <div class="tabela-wrap">
-        <table>
-          <caption>Itens aceitos e não aceitos no Ponto da Fibra (Vila A)</caption>
-          <thead>
-            <tr><th scope="col">Pode</th><th scope="col">Não pode</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Celulares</td><td>TVs e monitores de tubo</td></tr>
-            <tr><td>Partes de computadores</td><td>Pilhas</td></tr>
-            <tr><td>Nobreaks e estabilizadores</td><td>Plásticos</td></tr>
-            <tr><td>Pendrives e HDs</td><td>Lâmpadas</td></tr>
-            <tr><td>Monitores LCD</td><td>Cartuchos de toner</td></tr>
-            <tr><td>DVDs, videogames e eletrodomésticos</td><td></td></tr>
-            <tr><td>Cabos e fios</td><td></td></tr>
-          </tbody>
-        </table>
+        <ol class="linha-tempo">
+          <li class="passo reveal"><span class="passo-num" aria-hidden="true">1</span><h3>Apague seus dados</h3><p>Faça backup das informações do celular, notebook ou HD e restaure o aparelho para o padrão de fábrica.</p></li>
+          <li class="passo reveal"><span class="passo-num" aria-hidden="true">2</span><h3>Retire pilhas e baterias</h3><p>Retire as pilhas e baterias dos aparelhos e guarde-as separadas.</p></li>
+          <li class="passo reveal"><span class="passo-num" aria-hidden="true">3</span><h3>Proteja os polos das baterias de lítio</h3><p>Cubra os polos com fita adesiva. Isso evita curto-circuito e incêndio.</p></li>
+          <li class="passo reveal"><span class="passo-num" aria-hidden="true">4</span><h3>Cuidado com baterias danificadas</h3><p>Não quebre, não fure e não molhe baterias infladas. Leve-as com cuidado.</p></li>
+          <li class="passo reveal"><span class="passo-num" aria-hidden="true">5</span><h3>Guarde em local seco</h3><p>Armazene tudo em caixa ou pote seco até levar ao ponto de coleta.</p></li>
+          <li class="passo reveal"><span class="passo-num" aria-hidden="true">6</span><h3>Confirme antes de sair</h3><p>Antes de sair de casa, confirme se o local aceita o item que você vai levar.</p></li>
+        </ol>
+
+        <div class="split reveal">
+          <div class="foto foto-altura" role="img" aria-label="Celulares e cabos antigos guardados em uma caixa" style="background-image:url('../img/descarte-preparo.webp')"></div>
+          <div>
+            <h3>Pode ou não pode?</h3>
+            <p class="aviso"><strong>Atenção:</strong> os pontos desta página <strong>não recebem pilhas comuns</strong>. Veja o bloco de pilhas em "Pontos de coleta".</p>
+            <div class="pode-nao-pode">
+              <div class="coluna-pode">
+                <h4><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12l4 4 10-10"/></svg> Pode (Ponto da Fibra, Vila A)</h4>
+                <ul class="chips">
+                  <li>Celulares</li><li>Partes de computadores</li><li>Nobreaks e estabilizadores</li><li>Pendrives e HDs</li><li>Monitores LCD</li><li>DVDs, videogames e eletrodomésticos</li><li>Cabos e fios</li>
+                </ul>
+              </div>
+              <div class="coluna-nao-pode">
+                <h4><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M6 6l12 12M18 6L6 18"/></svg> Não pode</h4>
+                <ul class="chips">
+                  <li>TVs e monitores de tubo</li><li>Pilhas</li><li>Plásticos</li><li>Lâmpadas</li><li>Cartuchos de toner</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pequeno">Fonte: <!-- REVISAR: inserir URL da publicação da Itaipu --> publicação da Itaipu. Lista não exaustiva: confirme o item específico antes de ir.</p>
+          </div>
+        </div>
       </div>
-      <p class="pequeno">Fonte: <!-- REVISAR: inserir URL da publicação da Itaipu --> publicação da Itaipu. Lista não exaustiva: confirme o item específico antes de ir.</p>
     </section>
 
     <!-- 4.4 Pontos de coleta -->
-    <section id="pontos-de-coleta" class="secao">
-      <h2>Pontos de coleta</h2>
-      <p class="aviso">Confirme sempre antes de ir. Informações podem mudar.</p>
+    <section id="pontos-de-coleta" class="secao fundo-claro">
+      <div class="container">
+        <h2>Pontos de coleta</h2>
+        <p class="aviso">Confirme sempre antes de ir. Informações podem mudar.</p>
 
-      <div class="cartoes-locais">
-        <article class="local">
-          <h3>Lixotec</h3>
-          <p><strong>Endereço:</strong> Av. Bonito-Lindo, 720, Portal da Foz, Foz do Iguaçu–PR, CEP 85859-386</p>
-          <p><strong>Telefone/WhatsApp:</strong> (45) 99947-3674</p>
-          <p><strong>Horário informado:</strong> segunda a sexta, 8h às 16h</p>
-          <p><strong>Atende:</strong> empresas, instituições e comunidade. Possui agendamento de retirada.</p>
-          <p><strong>Materiais:</strong> resíduos eletroeletrônicos. Confirme o item específico antes de ir.</p>
-          <p class="pequeno">Fonte: <!-- REVISAR: inserir URL do site oficial da Lixotec --> site oficial da Lixotec.<br>Informação verificada em: <!-- REVISAR: preencher após contato --> [DD/MM/2026]</p>
-          <div class="botoes">
-            <a class="botao" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Bonito-Lindo+720+Foz+do+Igua%C3%A7u" target="_blank" rel="noopener">Abrir no mapa</a>
-            <a class="botao botao-secundario" href="https://wa.me/5545999473674" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <div class="grid-2">
+          <article class="local reveal">
+            <div class="foto foto-topo" role="img" aria-label="Coletor de lixo eletrônico" style="background-image:url('../img/ponto-lixotec.webp')"></div>
+            <span class="etiqueta etiqueta-agenda">Agendamento</span>
+            <div class="local-corpo">
+              <h3>Lixotec</h3>
+              <ul class="info-lista">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 22s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><strong>Endereço:</strong> Av. Bonito-Lindo, 720, Portal da Foz, Foz do Iguaçu–PR, CEP 85859-386</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg><span><strong>Telefone/WhatsApp:</strong> (45) 99947-3674</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span><strong>Horário informado:</strong> segunda a sexta, 8h às 16h</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12l4 4 10-10"/></svg><span><strong>Atende:</strong> empresas, instituições e comunidade. Possui agendamento de retirada.</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12l4 4 10-10"/></svg><span><strong>Materiais:</strong> resíduos eletroeletrônicos. Confirme o item específico antes de ir.</span></li>
+              </ul>
+              <p class="pequeno">Fonte: <!-- REVISAR: inserir URL do site oficial da Lixotec --> site oficial da Lixotec.<br>Informação verificada em: <!-- REVISAR: preencher após contato --> [DD/MM/2026]</p>
+              <div class="botoes">
+                <a class="botao" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Bonito-Lindo+720+Foz+do+Igua%C3%A7u" target="_blank" rel="noopener">Abrir no mapa</a>
+                <a class="botao botao-contorno-escuro" href="https://wa.me/5545999473674" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="local reveal">
+            <div class="foto foto-topo" role="img" aria-label="Coletor de lixo eletrônico" style="background-image:url('../img/ponto-fibra.webp')"></div>
+            <span class="etiqueta etiqueta-livre">Acesso livre</span>
+            <div class="local-corpo">
+              <h3>Ponto da Fibra – Vila A</h3>
+              <p class="destaque-info">Parceria com a Lixotec.</p>
+              <ul class="info-lista">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 22s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><strong>Endereço:</strong> Av. Gramado, 50, Vila A, Foz do Iguaçu–PR</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12l4 4 10-10"/></svg><span><strong>Aceita:</strong> celulares, partes de computadores, nobreaks, estabilizadores, pendrives, HDs, monitores LCD, aparelhos de DVD, videogames, eletrodomésticos, CDs, DVDs, disquetes, fitas, cabos e fios, entre outros.</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M6 6l12 12M18 6L6 18"/></svg><span><strong>Não aceita:</strong> TVs e monitores de tubo, pilhas, plásticos, lâmpadas e cartuchos de toner.</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span><strong>Horário e telefone:</strong> não informados na fonte. Confirme antes de ir.</span></li>
+              </ul>
+              <p class="pequeno">Fonte: <!-- REVISAR: inserir URL da publicação da Itaipu --> publicação da Itaipu.<br>Informação verificada em: <!-- REVISAR: preencher após contato --> [DD/MM/2026]</p>
+              <div class="botoes">
+                <a class="botao" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Gramado+50+Vila+A+Foz+do+Igua%C3%A7u" target="_blank" rel="noopener">Abrir no mapa</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mapa reveal">
+          <iframe title="Mapa de Foz do Iguaçu" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-54.70%2C-25.65%2C-54.45%2C-25.45&amp;layer=mapnik"></iframe>
+          <p class="pequeno">Mapa de referência da cidade. Use os botões "Abrir no mapa" de cada ponto para ver o endereço exato.</p>
+        </div>
+
+        <div class="banner-pilhas reveal" id="bloco-pilhas">
+          <div class="foto" role="img" aria-label="Pilhas usadas reunidas para descarte" style="background-image:url('../img/pilhas.webp')"></div>
+          <div class="banner-texto">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/></svg> Pilhas e baterias</h3>
+            <p><strong>Os pontos acima não recebem pilhas comuns.</strong></p>
+            <p>Pela logística reversa, prevista na Política Nacional de Resíduos Sólidos (Lei 12.305/2010), lojas, supermercados e assistências técnicas que vendem pilhas e baterias devem oferecer coleta.</p>
+            <p>Procure o coletor, conhecido como "papa-pilhas", nesses estabelecimentos e pergunte no balcão.</p>
+            <!-- REVISAR: adicionar aqui os pontos de pilhas confirmados em visita de campo. Não inventar endereços. -->
           </div>
-        </article>
-
-        <article class="local">
-          <h3>Ponto da Fibra – Vila A</h3>
-          <p class="destaque-info">Parceria com a Lixotec.</p>
-          <p><strong>Endereço:</strong> Av. Gramado, 50, Vila A, Foz do Iguaçu–PR</p>
-          <p><strong>Aceita:</strong> celulares, partes de computadores, nobreaks, estabilizadores, pendrives, HDs, monitores LCD, aparelhos de DVD, videogames, eletrodomésticos, CDs, DVDs, disquetes, fitas, cabos e fios, entre outros.</p>
-          <p><strong>Não aceita:</strong> TVs e monitores de tubo, pilhas, plásticos, lâmpadas e cartuchos de toner.</p>
-          <p><strong>Horário e telefone:</strong> não informados na fonte. Confirme antes de ir.</p>
-          <p class="pequeno">Fonte: <!-- REVISAR: inserir URL da publicação da Itaipu --> publicação da Itaipu.<br>Informação verificada em: <!-- REVISAR: preencher após contato --> [DD/MM/2026]</p>
-          <div class="botoes">
-            <a class="botao" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Gramado+50+Vila+A+Foz+do+Igua%C3%A7u" target="_blank" rel="noopener">Abrir no mapa</a>
-          </div>
-        </article>
-      </div>
-
-      <div class="bloco-alerta" id="bloco-pilhas">
-        <h3>Pilhas e baterias</h3>
-        <p><strong>Os pontos acima não recebem pilhas comuns.</strong></p>
-        <p>Pela logística reversa, prevista na Política Nacional de Resíduos Sólidos (Lei 12.305/2010), lojas, supermercados e assistências técnicas que vendem pilhas e baterias devem oferecer coleta.</p>
-        <p>Procure o coletor, conhecido como "papa-pilhas", nesses estabelecimentos e pergunte no balcão.</p>
-        <!-- REVISAR: adicionar aqui os pontos de pilhas confirmados em visita de campo. Não inventar endereços. -->
+        </div>
       </div>
     </section>
 
     <!-- 4.5 Empresas -->
     <section id="empresas" class="secao">
-      <h2>Para empreendedores</h2>
-      <p>Empresas também são responsáveis pelo resíduo que geram. Separar e destinar corretamente os eletrônicos e as pilhas evita multas, protege o meio ambiente e melhora a imagem do seu negócio.</p>
+      <div class="container">
+        <h2>Para empreendedores</h2>
+        <div class="split reveal">
+          <div>
+            <p>Empresas também são responsáveis pelo resíduo que geram. Separar e destinar corretamente os eletrônicos e as pilhas evita multas, protege o meio ambiente e melhora a imagem do seu negócio.</p>
+            <h3>Checklist para o seu negócio</h3>
+            <ul class="checks">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12l4 4 10-10"/></svg>Separe eletrônicos e pilhas em uma caixa identificada.</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12l4 4 10-10"/></svg>Mantenha registro do que foi descartado.</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12l4 4 10-10"/></svg>Agende a retirada com a Lixotec.</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12l4 4 10-10"/></svg>Coloque um coletor de pilhas para os clientes. Isso gera boa imagem e cumpre a lei.</li>
+            </ul>
+          </div>
+          <div class="foto foto-altura" role="img" aria-label="Balcão de uma assistência técnica" style="background-image:url('../img/empreendedor.webp')"></div>
+        </div>
 
-      <h3>Checklist para o seu negócio</h3>
-      <ul class="checklist">
-        <li>Separe eletrônicos e pilhas em uma caixa identificada.</li>
-        <li>Mantenha registro do que foi descartado.</li>
-        <li>Agende a retirada com a Lixotec.</li>
-        <li>Coloque um coletor de pilhas para os clientes. Isso gera boa imagem e cumpre a lei.</li>
-      </ul>
+        <div class="cta-faixa reveal">
+          <p>Sua empresa gera lixo eletrônico? Agende a coleta.</p>
+          <a class="botao botao-contorno" href="https://wa.me/5545999473674" target="_blank" rel="noopener">Agendar coleta com a Lixotec</a>
+        </div>
 
-      <div class="botoes">
-        <a class="botao" href="https://wa.me/5545999473674" target="_blank" rel="noopener">Agendar coleta com a Lixotec</a>
+        <!-- REVISAR: estabelecimento observado na Etapa 3 -->
+        <div class="cartao estudo-caso reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M4 19V5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg>
+          <h3>Estudo de caso</h3>
+          <p>Em breve.</p>
+        </div>
       </div>
+    </section>
 
-      <!-- REVISAR: estabelecimento observado na Etapa 3 -->
-      <div class="bloco">
-        <h3>Estudo de caso</h3>
-        <p>Em breve.</p>
+    <!-- Nova seção: Você sabia? -->
+    <section id="voce-sabia" class="secao fundo-claro">
+      <div class="container">
+        <h2>Você sabia?</h2>
+        <div class="grid-3">
+          <article class="cartao curiosidade reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/></svg>
+            <p>Pilhas e baterias contêm metais que podem contaminar o solo e a água quando descartadas no lixo comum.</p>
+            <p class="fonte-pequena">Fonte: a definir <!-- REVISAR: incluir fonte --></p>
+          </article>
+          <article class="cartao curiosidade reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+            <p>Pela Política Nacional de Resíduos Sólidos, lojas que vendem pilhas e baterias devem oferecer a coleta desses produtos após o uso.</p>
+            <p class="fonte-pequena">Fonte: BRASIL, Lei 12.305/2010 <!-- REVISAR: incluir artigo específico --></p>
+          </article>
+          <article class="cartao curiosidade reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-grande"><path d="M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>
+            <p>Consertar um aparelho antes de trocá-lo adia o descarte e reduz a quantidade de lixo eletrônico gerada.</p>
+            <p class="fonte-pequena">Fonte: a definir <!-- REVISAR: incluir fonte --></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nova seção: Perguntas frequentes -->
+    <section id="perguntas" class="secao">
+      <div class="container estreito">
+        <h2>Perguntas frequentes</h2>
+        <div class="acordeao reveal">
+          <details>
+            <summary>Posso jogar pilha no lixo comum?</summary>
+            <p>Não. Pilhas e baterias devem ser levadas a um local de coleta. Os pontos desta página não recebem pilhas comuns; procure o coletor em lojas e assistências técnicas.</p>
+          </details>
+          <details>
+            <summary>O que faço com celular que não liga mais?</summary>
+            <p>Antes de tudo, apague seus dados (passo 1 da seção "Como descartar"). Depois, leve o aparelho ao Ponto da Fibra, na Vila A, que aceita celulares.</p>
+          </details>
+          <details>
+            <summary>Bateria estufada é perigosa?</summary>
+            <p>Pode ser. Não quebre, não fure e não molhe a bateria. Guarde-a em local seco, separada de outros materiais, e leve ao ponto de coleta com cuidado. Confirme o procedimento com o local antes de sair.</p>
+          </details>
+          <details>
+            <summary>Preciso pagar para descartar?</summary>
+            <p>Confirme com o local antes de ir. As fontes consultadas para este site não trazem informação sobre custos.</p>
+          </details>
+          <details>
+            <summary>Como apago meus dados antes de descartar?</summary>
+            <p>Faça backup das informações importantes e restaure o aparelho para o padrão de fábrica. Os passos variam de acordo com o modelo, então consulte o manual do seu aparelho.</p>
+          </details>
+        </div>
       </div>
     </section>
 
     <!-- 4.6 Depoimentos -->
-    <section id="depoimentos" class="secao">
-      <h2>Depoimentos, dicas e sugestões</h2>
-      <p>Compartilhe sua experiência ou sugestão. Seu comentário passa por revisão antes de aparecer.</p>
+    <section id="depoimentos" class="secao fundo-claro">
+      <div class="container">
+        <h2>Depoimentos, dicas e sugestões</h2>
+        <p>Compartilhe sua experiência ou sugestão. Seu comentário passa por revisão antes de aparecer.</p>
 
-      <div id="aviso-supabase" class="aviso" role="status" hidden></div>
+        <div id="aviso-supabase" class="aviso" role="status" hidden></div>
 
-      <form id="form-depoimento" class="formulario" novalidate>
-        <div class="campo">
-          <label for="nome">Nome ou apelido <span class="obrigatorio">(obrigatório)</span></label>
-          <input type="text" id="nome" name="nome" maxlength="40" required aria-describedby="erro-nome ajuda-nome" autocomplete="nickname">
-          <p id="ajuda-nome" class="ajuda">De 2 a 40 caracteres.</p>
-          <p id="erro-nome" class="erro" aria-live="polite"></p>
+        <div class="depoimentos-grid">
+          <form id="form-depoimento" class="formulario reveal" novalidate>
+            <div class="campo">
+              <label for="nome">Nome ou apelido <span class="obrigatorio">(obrigatório)</span></label>
+              <input type="text" id="nome" name="nome" maxlength="40" required aria-describedby="erro-nome ajuda-nome" autocomplete="nickname">
+              <p id="ajuda-nome" class="ajuda">De 2 a 40 caracteres.</p>
+              <p id="erro-nome" class="erro" aria-live="polite"></p>
+            </div>
+
+            <div class="campo">
+              <label for="tipo">Tipo</label>
+              <select id="tipo" name="tipo">
+                <option value="depoimento">Depoimento</option>
+                <option value="dica">Dica</option>
+                <option value="sugestao">Sugestão</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="mensagem">Mensagem <span class="obrigatorio">(obrigatória)</span></label>
+              <textarea id="mensagem" name="mensagem" rows="5" maxlength="500" required aria-describedby="erro-mensagem contador-mensagem"></textarea>
+              <p id="contador-mensagem" class="ajuda">0 / 500 caracteres</p>
+              <p id="erro-mensagem" class="erro" aria-live="polite"></p>
+            </div>
+
+            <div class="campo">
+              <label for="bairro">Bairro <span class="ajuda-inline">(opcional)</span></label>
+              <input type="text" id="bairro" name="bairro" maxlength="40" autocomplete="off">
+              <p id="erro-bairro" class="erro" aria-live="polite"></p>
+            </div>
+
+            <div class="campo campo-check">
+              <input type="checkbox" id="consentimento" name="consentimento" required>
+              <label for="consentimento">Concordo que meu nome ou apelido e minha mensagem podem ser exibidos publicamente após revisão.</label>
+              <p id="erro-consentimento" class="erro" aria-live="polite"></p>
+            </div>
+
+            <p class="aviso">Não informe telefone, e-mail ou endereço. Seu comentário passa por revisão antes de aparecer.</p>
+
+            <!-- Campo anti-spam (honeypot): oculto para pessoas, visível para robôs -->
+            <div class="hp" aria-hidden="true">
+              <label for="site">Não preencha este campo</label>
+              <input type="text" id="site" name="site" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button type="submit" class="botao" id="btn-enviar">Enviar</button>
+            <p id="resultado-envio" class="resultado" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="publicados">
+            <h3>Comentários publicados</h3>
+            <div class="chips-filtro" role="group" aria-label="Filtrar por tipo">
+              <button type="button" class="chip-filtro" data-tipo="todos" aria-pressed="true">Todos</button>
+              <button type="button" class="chip-filtro" data-tipo="depoimento" aria-pressed="false">Depoimentos</button>
+              <button type="button" class="chip-filtro" data-tipo="dica" aria-pressed="false">Dicas</button>
+              <button type="button" class="chip-filtro" data-tipo="sugestao" aria-pressed="false">Sugestões</button>
+            </div>
+            <p id="status-lista" role="status" aria-live="polite"></p>
+            <ul id="lista-depoimentos" class="lista-depoimentos"></ul>
+          </div>
         </div>
-
-        <div class="campo">
-          <label for="tipo">Tipo</label>
-          <select id="tipo" name="tipo">
-            <option value="depoimento">Depoimento</option>
-            <option value="dica">Dica</option>
-            <option value="sugestao">Sugestão</option>
-          </select>
-        </div>
-
-        <div class="campo">
-          <label for="mensagem">Mensagem <span class="obrigatorio">(obrigatória)</span></label>
-          <textarea id="mensagem" name="mensagem" rows="5" maxlength="500" required aria-describedby="erro-mensagem contador-mensagem"></textarea>
-          <p id="contador-mensagem" class="ajuda">0 / 500 caracteres</p>
-          <p id="erro-mensagem" class="erro" aria-live="polite"></p>
-        </div>
-
-        <div class="campo">
-          <label for="bairro">Bairro <span class="ajuda-inline">(opcional)</span></label>
-          <input type="text" id="bairro" name="bairro" maxlength="40" autocomplete="off">
-          <p id="erro-bairro" class="erro" aria-live="polite"></p>
-        </div>
-
-        <div class="campo campo-check">
-          <input type="checkbox" id="consentimento" name="consentimento" required>
-          <label for="consentimento">Concordo que meu nome ou apelido e minha mensagem podem ser exibidos publicamente após revisão.</label>
-          <p id="erro-consentimento" class="erro" aria-live="polite"></p>
-        </div>
-
-        <p class="aviso">Não informe telefone, e-mail ou endereço. Seu comentário passa por revisão antes de aparecer.</p>
-
-        <!-- Campo anti-spam (honeypot): oculto para pessoas, visível para robôs -->
-        <div class="hp" aria-hidden="true">
-          <label for="site">Não preencha este campo</label>
-          <input type="text" id="site" name="site" tabindex="-1" autocomplete="off">
-        </div>
-
-        <button type="submit" class="botao" id="btn-enviar">Enviar</button>
-        <p id="resultado-envio" class="resultado" role="status" aria-live="polite"></p>
-      </form>
-
-      <h3>Comentários publicados</h3>
-      <div class="filtro">
-        <label for="filtro-tipo">Mostrar:</label>
-        <select id="filtro-tipo">
-          <option value="todos">Todos</option>
-          <option value="depoimento">Depoimentos</option>
-          <option value="dica">Dicas</option>
-          <option value="sugestao">Sugestões</option>
-        </select>
       </div>
-      <p id="status-lista" role="status" aria-live="polite"></p>
-      <ul id="lista-depoimentos" class="lista-depoimentos"></ul>
     </section>
 
     <!-- 4.7 Referências -->
     <section id="referencias" class="secao">
-      <h2>Referências</h2>
-      <!-- REVISAR: completar com as fontes usadas, em ABNT -->
-      <ul class="referencias">
-        <li>LIXOTEC. Site oficial. Disponível em: <!-- REVISAR: inserir URL -->. Acesso em: DD mês 2026.</li>
-        <li>ITAIPU BINACIONAL. Publicação sobre o Ponto da Fibra – Vila A. Disponível em: <!-- REVISAR: inserir URL -->. Acesso em: DD mês 2026.</li>
-        <li>BRASIL. Lei nº 12.305, de 2 de agosto de 2010. Institui a Política Nacional de Resíduos Sólidos. Diário Oficial da União, Brasília, DF, 3 ago. 2010. Disponível em: <!-- REVISAR: inserir URL -->. Acesso em: DD mês 2026.</li>
-      </ul>
-      <!-- REVISAR: incluir referências dos conceitos da cartilha (sustentabilidade, pegada ecológica, 5 Rs) -->
+      <div class="container">
+        <h2>Referências</h2>
+        <!-- REVISAR: completar com as fontes usadas, em ABNT -->
+        <ul class="referencias">
+          <li>LIXOTEC. Site oficial. Disponível em: <!-- REVISAR: inserir URL -->. Acesso em: DD mês 2026.</li>
+          <li>ITAIPU BINACIONAL. Publicação sobre o Ponto da Fibra – Vila A. Disponível em: <!-- REVISAR: inserir URL -->. Acesso em: DD mês 2026.</li>
+          <li>BRASIL. Lei nº 12.305, de 2 de agosto de 2010. Institui a Política Nacional de Resíduos Sólidos. Diário Oficial da União, Brasília, DF, 3 ago. 2010. Disponível em: <!-- REVISAR: inserir URL -->. Acesso em: DD mês 2026.</li>
+        </ul>
+        <!-- REVISAR: incluir referências dos conceitos da cartilha (sustentabilidade, pegada ecológica, 5 Rs) e das curiosidades -->
+      </div>
     </section>
 
   </main>
 
+  <button type="button" class="voltar-topo" id="voltar-topo" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
   <footer class="rodape">
-    <p>Página desenvolvida para fins acadêmicos por Henrique Paes de Almeida Washington — Engenharia de Software, Projeto Multidisciplinar II, 2026.</p>
-    <p>As informações podem mudar. Confirme com o local antes de ir.</p>
-    <p>Créditos das imagens: nenhuma imagem externa utilizada até o momento.</p>
+    <div class="container rodape-grid">
+      <div>
+        <p class="rodape-marca">EcoConecta Foz</p>
+        <p>Projeto acadêmico sobre descarte de pilhas e eletrônicos em Foz do Iguaçu.</p>
+        <p>As informações podem mudar. Confirme com o local antes de ir.</p>
+      </div>
+      <nav aria-label="Links rápidos">
+        <p class="rodape-titulo">Links rápidos</p>
+        <ul>
+          <li><a href="#cartilha">Cartilha</a></li>
+          <li><a href="#como-descartar">Como descartar</a></li>
+          <li><a href="#pontos-de-coleta">Pontos de coleta</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#referencias">Referências</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="rodape-titulo">Contatos úteis</p>
+        <ul>
+          <li><a href="https://wa.me/5545999473674" target="_blank" rel="noopener">Lixotec no WhatsApp</a></li>
+          <li>Lixotec: (45) 99947-3674</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container rodape-base">
+      <p>Página desenvolvida para fins acadêmicos por Henrique Paes de Almeida Washington — Engenharia de Software, Projeto Multidisciplinar II, 2026.</p>
+      <p>Créditos das imagens: ver <a href="img/CREDITOS.md">img/CREDITOS.md</a>.</p>
+    </div>
   </footer>
 
   <script src="js/config.js"></script>
