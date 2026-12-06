@@ -665,6 +665,13 @@ main {
 .banner-texto p {
   margin: 0.5rem 0;
 }
+.pontos-pilhas {
+  margin: 0.25rem 0 0.75rem;
+  padding-left: 1.2rem;
+}
+.pontos-pilhas li {
+  margin-bottom: 0.3rem;
+}
 
 /* Empresas */
 .cta-faixa {
