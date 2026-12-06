@@ -1,0 +1,2 @@
+-- Esquema do Supabase para depoimentos. Ainda não aplicado (pendente).
+-- Ver a especificação em PROMPT_EcoConecta_Foz.md, seção 4.6.

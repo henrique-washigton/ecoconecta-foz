@@ -1,0 +1,26 @@
+/* EcoConecta Foz - estilos base (mobile first) */
+
+:root {
+  --verde-folha: #4caf50;
+  --verde-escuro: #1b5e20;
+  --off-white: #fafaf5;
+  --laranja-alerta: #e65100;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  background: var(--off-white);
+  color: #1a1a1a;
+}
+
+.pular {
+  position: absolute;
+  left: -9999px;
+}
+
+.pular:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}
