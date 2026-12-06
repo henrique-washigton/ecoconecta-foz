@@ -185,7 +185,7 @@ main {
   color: #fff;
   background:
     linear-gradient(135deg, rgba(27, 94, 32, 0.92), rgba(27, 94, 32, 0.6)),
-    url("../img/hero.webp") center / cover no-repeat,
+    url("../img/hero.svg") center / cover no-repeat,
     linear-gradient(135deg, #1b5e20, #43a047);
   padding: 4rem 1rem;
 }
